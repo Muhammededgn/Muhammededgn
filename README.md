@@ -33,7 +33,3 @@ The figure in the banner comes from the cover of one of my favourite albums, *İ
 My favourite films are the *Matrix* trilogy, for the philosophy and the cinematography. My favourite book series is *The Maze Runner* by James Dashner. I loved it as a kid and wanted to live in that world.
 
 These days I'm also trying to improve my German.
-
-## On the keyboard
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg"><img src="assets/year-light.svg" width="100%" alt="1,546 contributions in 2026, with 34 pull requests merged and 44 issues closed"></picture>
